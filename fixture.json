@@ -1,0 +1,8 @@
+{
+  "history": ["train-times", "campus-map", "cafeteria", "train-times", "campus-map", "train-times"],
+  "pages": {
+    "train-times": "Next train leaves at 08:20.",
+    "campus-map": "The library is north of the main quad.",
+    "cafeteria": "Lunch service starts at 11:30."
+  }
+}
