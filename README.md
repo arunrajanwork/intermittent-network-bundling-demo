@@ -4,6 +4,8 @@ A client has time to download two pages before going offline. Which two would be
 
 The [original Stony Brook project](https://github.com/arunrajansharma/History-aware-proactive-data-bundling-systems-for-intermittent-networks) was built by Arun Rajan, Farhaan Jalia, and Amit Gupta. It included a Node server, Python preprocessing, a comparison client, and an Android app. The portable demo keeps the ranking and two reconnect workflows. A build step ranks pages and creates the archive before the local server starts. It uses a fixed local catalog and a Python cache reader in place of the legacy Android and public-cloud setup.
 
+Read [What to Download Before the Network Disappears](https://www.learnwitharunrajan.com/blog/what-to-download-before-the-network-disappears) for the illustrated walkthrough.
+
 ## Requirements
 
 - Python 3.11 or newer
